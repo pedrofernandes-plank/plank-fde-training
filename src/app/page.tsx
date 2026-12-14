@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+
+export const metadata: Metadata = {
+  description:
+    "Enterprise workflows, handled. WorkBot routes requests, approvals and hand-offs between teams to the right person.",
+};
 
 export default function Home() {
   return (
