@@ -33,8 +33,8 @@ component possible.
 
 **Environment variables**
 
-Only `src/lib/env.ts` reads `process.env`. It validates the values and exports
-them; everything else imports from `@/lib/env`.
+Only `src/lib/config.ts` reads `process.env`. It validates the values and exports
+them; everything else imports from `@/lib/config`.
 
 **Commits**
 
