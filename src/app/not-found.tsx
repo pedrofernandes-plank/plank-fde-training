@@ -10,9 +10,6 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col justify-center gap-6 px-4 py-16">
-      <p className="text-sm font-semibold tracking-tight text-muted-foreground">
-        WorkBot
-      </p>
       <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
         404: Page not found
       </h1>
