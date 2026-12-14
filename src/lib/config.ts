@@ -1,8 +1,3 @@
-/**
- * The only module that reads process.env. Import values from "@/lib/config".
- * Fallbacks cover local development, where Vercel's variables are not set.
- */
-
 type Environment = "production" | "preview" | "development";
 
 function readEnvironment(): Environment {
