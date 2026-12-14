@@ -19,8 +19,6 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: "WorkBot",
     type: "website",
-    title: "WorkBot",
-    description: "WorkBot runs the everyday workflows of a company.",
   },
   twitter: { card: "summary" },
 };
