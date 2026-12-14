@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .bg { fill: #171717; }
+    .fg { fill: #fafafa; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #fafafa; }
+      .fg { fill: #171717; }
+    }
+  </style>
+  <circle class="bg" cx="16" cy="16" r="16" />
+  <path class="fg" d="M4.15 9.60H7.25L9.75 22.60H6.65ZM9.35 13.10H12.45L9.75 22.60H6.65ZM9.35 13.10H12.45L15.15 22.60H12.05ZM14.55 9.60H17.65L15.15 22.60H12.05ZM18.55 9.60H21.55V22.60H18.55ZM23.45 13.80a4.4 4.4 0 1 1 0 8.8a4.4 4.4 0 1 1 0 -8.8ZM23.45 16.45a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0 -3.5Z" />
+</svg>
