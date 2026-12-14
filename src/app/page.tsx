@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 export default function Home() {
   return (
@@ -30,12 +31,12 @@ export default function Home() {
           the work instead of chasing it.
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
-          <Link href="/settings" className={buttonVariants({ size: "lg" })}>
+          <Link href="/settings" className={cn(buttonVariants({ size: "lg" }))}>
             Settings
           </Link>
           <a
             href="/api/health"
-            className={buttonVariants({ variant: "outline", size: "lg" })}
+            className={cn(buttonVariants({ variant: "outline", size: "lg" }))}
           >
             Health check
           </a>
