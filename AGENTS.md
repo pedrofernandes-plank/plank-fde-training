@@ -5,12 +5,13 @@ Next.js (App Router), TypeScript, Tailwind CSS v4, shadcn/ui. pnpm only (never n
 
 ## Commands
 
-| Command                          | What it does                                        |
-| -------------------------------- | --------------------------------------------------- |
-| `pnpm dev`                       | Start the dev server                                |
-| `pnpm check`                     | Lint, format check, typecheck, build (CI runs this) |
-| `pnpm format`                    | Format all files with Prettier                      |
-| `pnpm dlx shadcn@latest add <c>` | Add a shadcn/ui component                           |
+| Command                          | What it does                                              |
+| -------------------------------- | --------------------------------------------------------- |
+| `pnpm dev`                       | Start the dev server                                      |
+| `pnpm check`                     | Lint, format check, typecheck, test, build (CI runs this) |
+| `pnpm test`                      | Run the Vitest suite once                                 |
+| `pnpm format`                    | Format all files with Prettier                            |
+| `pnpm dlx shadcn@latest add <c>` | Add a shadcn/ui component                                 |
 
 Run `pnpm check` before every commit.
 
