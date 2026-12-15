@@ -37,6 +37,13 @@ component possible.
 Only `src/lib/config.ts` reads `process.env`. It validates the values and exports
 them; everything else imports from `@/lib/config`.
 
+**Tests**
+
+Put each test beside its component: `name.test.tsx` sits next to `name.tsx`.
+Render Server Components to a string with `renderToStaticMarkup` from
+`react-dom/server`. A Client Component (`"use client"`) may need events or state
+in a test; only then add jsdom and a DOM testing library.
+
 **Commits**
 
 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/):
