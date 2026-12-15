@@ -15,6 +15,8 @@ Next.js (App Router), TypeScript, Tailwind CSS v4, shadcn/ui. pnpm only (never n
 
 Run `pnpm check` before every commit.
 
+**Claude Code setup** (`.claude/`): skills `/api-route`, `/component`, `/pr-review` and `/pre-deploy`; reviewer agents `bug-hunter`, `performance-reviewer` and `security-reviewer` (run by `/pr-review`); a PostToolUse hook in `settings.json` that runs Prettier on every file after Edit or Write.
+
 ## Conventions
 
 **Where files go** (all under `src/`)
