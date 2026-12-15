@@ -5,12 +5,13 @@ Next.js (App Router), TypeScript, Tailwind CSS v4, shadcn/ui. pnpm only (never n
 
 ## Commands
 
-| Command                          | What it does                                        |
-| -------------------------------- | --------------------------------------------------- |
-| `pnpm dev`                       | Start the dev server                                |
-| `pnpm check`                     | Lint, format check, typecheck, build (CI runs this) |
-| `pnpm format`                    | Format all files with Prettier                      |
-| `pnpm dlx shadcn@latest add <c>` | Add a shadcn/ui component                           |
+| Command                          | What it does                                              |
+| -------------------------------- | --------------------------------------------------------- |
+| `pnpm dev`                       | Start the dev server                                      |
+| `pnpm check`                     | Lint, format check, typecheck, test, build (CI runs this) |
+| `pnpm test`                      | Run the Vitest suite once                                 |
+| `pnpm format`                    | Format all files with Prettier                            |
+| `pnpm dlx shadcn@latest add <c>` | Add a shadcn/ui component                                 |
 
 Run `pnpm check` before every commit.
 
@@ -35,6 +36,13 @@ component possible.
 
 Only `src/lib/config.ts` reads `process.env`. It validates the values and exports
 them; everything else imports from `@/lib/config`.
+
+**Tests**
+
+Put each test beside its component: `name.test.tsx` sits next to `name.tsx`.
+Render Server Components to a string with `renderToStaticMarkup` from
+`react-dom/server`. A Client Component (`"use client"`) may need events or state
+in a test; only then add jsdom and a DOM testing library.
 
 **Commits**
 
